@@ -14,7 +14,7 @@ The project folder contains 9 `.py` files:
 - **GetScore** - Gets the score based on the passed category and dice combination
 - **Dice_Art** - Contains functions to show die faces in the single-player simulation
 
-There are 3 HTML files which show the output of the ran simulations whose results were used in the report:
+There are 3 HTML files which show the output of the ran simulations whose results were used in the report:  
 ipython (1000 runs) - For 1000 iterations  
 ipython (10000 runs) - For 10,000 iterations  
 ipython (100000 runs) - For 100,000 iterations
